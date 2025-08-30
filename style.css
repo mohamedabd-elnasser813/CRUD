@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+.containr {
+    width: 75%;
+    margin: auto;
+    margin-top: 30px;
+}
+.show {
+    width: 75%;
+    /* background-color: blue; */
+    margin: auto;
+}
+
+.item img {
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
